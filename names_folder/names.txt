@@ -1,3 +1,5 @@
 janko
 nikola
 strahinja
+marko
+milos
