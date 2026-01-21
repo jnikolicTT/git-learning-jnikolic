@@ -3,3 +3,4 @@ nikola
 strahinja
 marko
 milos
+name_from_another_branch_conflict
