@@ -3,3 +3,4 @@ nikola
 strahinja
 marko
 milos
+novo_ime_grana_names
